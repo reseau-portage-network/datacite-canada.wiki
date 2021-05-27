@@ -12,7 +12,7 @@
   * [What APIs are available for DOI registration?](#what-apis-are-available-for-doi-registration)
   * [What APIs are available to retrieve information about DOIs?](#what-apis-are-available-to-retrieve-information-about-dois)
 - [Best Practices Guidance](#best-practices-guidance)
-  * [Can I delete a DOI? How should I manage DOIs for deleted records?](#can-i-delete-a-doi--how-should-i-manage-dois-for-deleted-records)
+  * [Can I delete a DOI? How should I manage DOIs for deleted records?](#can-i-delete-a-doi-how-should-i-manage-dois-for-deleted-records)
   * [Where can I find more information on the DataCite Metadata Schema?](#where-can-i-find-more-information-on-the-datacite-metadata-schema)
   * [How should I create DOIs for bilingual publications or datasets?](#how-should-i-create-dois-for-bilingual-publications-or-datasets)
   * [How do DOIs improve discoverability for my repository?](#how-do-dois-improve-discoverability-for-my-repository)
