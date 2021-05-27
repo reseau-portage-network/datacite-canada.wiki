@@ -1,4 +1,4 @@
-# DataCite Canada Consortium - FAQ
+# DataCite Canada Consortium - Member FAQ
 - [DataCite Accounts](#datacite-accounts)
   * [Why do I have multiple accounts?](#why-do-i-have-multiple-accounts)
   * [Are test accounts available?](#are-test-accounts-available)
