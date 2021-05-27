@@ -3,7 +3,7 @@
   * [Why do I have multiple accounts?](#why-do-i-have-multiple-accounts)
   * [Are test accounts available?](#are-test-accounts-available)
   * [Which account do I need to use to register DOIs?](#which-account-do-i-need-to-use-to-register-dois)
-  * [How do I reset the password(s) for my account(s)?](#how-do-i-reset-the-password-s--for-my-account-s)
+  * [How do I reset the password(s) for my account(s)?](#how-do-i-reset-the-passwords-for-my-accounts)
 - [Prefixes and Suffixes](#prefixes-and-suffixes)
   * [How do I add a prefix to my repository?](#how-do-i-add-a-prefix-to-my-repository)
   * [What should I choose for my DOI suffix?](#what-should-i-choose-for-my-doi-suffix)
