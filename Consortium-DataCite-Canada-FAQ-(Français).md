@@ -22,8 +22,8 @@
 ### Pourquoi avoir plusieurs comptes ?
 Chaque membre du Consortium DataCite Canada dispose d'un compte d'organisation du consortium et d'un compte de dépôt ou plusieurs comptes de dépôts.
 
-- Compte d’organisation du consortium : servant à gérer vos comptes de dépôts, y compris la mise à jour des informations sur les dépôts et l'attribution de préfixes.
-- Compte de dépôt : servant à créer, mettre à jour et gérer vos DOI. Chaque organisation du consortium peut avoir un compte de dépôt ou plusieurs comptes de dépôt.
+- **Compte d’organisation du consortium** : servant à gérer vos comptes de dépôts, y compris la mise à jour des informations sur les dépôts et l'attribution de préfixes.
+- **Compte de dépôt** : servant à créer, mettre à jour et gérer vos DOI. Chaque organisation du consortium peut avoir un compte de dépôt ou plusieurs comptes de dépôt.
 
 Votre compte d'organisation du consortium et vos comptes de dépôts ont des identifiants de compte uniques. Un identifiant de compte de dépôt commence par l'identifiant du compte d'organisation du consortium, suivi d'un point et d'un identifiant pour le dépôt contenant des lettres majuscules et des chiffres. Par exemple :
 - ABC — Identifiant du compte d'organisation du consortium
