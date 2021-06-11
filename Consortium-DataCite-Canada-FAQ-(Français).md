@@ -1,23 +1,22 @@
-  * [Comptes DataCite](#comptes-datacite)
-    + [Pourquoi avoir plusieurs comptes ?](#pourquoi-avoir-plusieurs-comptes)
-    + [Est-ce que des comptes de test sont disponibles ?](#est-ce-que-des-comptes-de-test-sont-disponibles)
-    + [Quel compte utiliser pour enregistrer les DOI ?](#quel-compte-utiliser-pour-enregistrer-les-doi)
-    + [Comment réinitialiser les mots de passe des comptes ?](#comment-réinitialiser-les-mots-de-passe-des-comptes)
-  * [Préfixes et suffixes](#pr-fixes-et-suffixes)
-    + [Comment ajouter un préfixe au dépôt ?](#comment-ajouter-un-préfixe-au-dépôt)
-    + [Quel suffixe choisir pour mon DOI ?](#quel-suffixe-choisir-pour-mon-doi)
-  * [API DataCite et intégration des dépôts](#api-datacite-et-int-gration-des-d-p-ts)
-    + [Existe-t-il une API d'intégration DataCite disponible pour mon dépôt ?](#existe-t-il-une-api-dintégration-datacite-disponible-pour-mon-dépôt)
-    + [Quelles API sont disponibles pour l'enregistrement des DOI ?](#quelles-api-sont-disponibles-pour-lenregistrement-des-doi)
-    + [Quelles API sont disponibles pour récupérer des informations sur les DOI ?](#quelles-api-sont-disponibles-pour-récupérer-des-informations-sur-les-doi)
-  * [Directives en matière de bonnes pratiques](#directives-en-mati-re-de-bonnes-pratiques)
-    + [Comment supprimer un DOI ? Comment gérer les DOI des enregistrements supprimés ?](#comment-supprimer-un-doi-comment-gérer-les-doi-des-enregistrements-supprimés)
-    + [Où trouver plus d'informations sur le schéma de métadonnées de DataCite ?](#où-trouver-plus-dinformations-sur-le-schéma-de-métadonnées-de-datacite)
-    + [Comment créer des DOI pour des publications ou des jeux de données bilingues ?](#comment-créer-des-doi-pour-des-publications-ou-des-jeux-de-données-bilingues)
-    + [Comment les DOI améliorent-ils la découverte de mon dépôt ?](#comment-les-doi-améliorent-ils-la-découverte-de-mon-dépôt)
+# Consortium DataCite Canada - FAQ des membres
 
-
-# Consortium DataCite Canada - FAQ
+- [Comptes DataCite](#comptes-datacite)
+  * [Pourquoi avoir plusieurs comptes ?](#pourquoi-avoir-plusieurs-comptes)
+  * [Est-ce que des comptes de test sont disponibles ?](#est-ce-que-des-comptes-de-test-sont-disponibles)
+  * [Quel compte utiliser pour enregistrer les DOI ?](#quel-compte-utiliser-pour-enregistrer-les-doi)
+  * [Comment réinitialiser les mots de passe des comptes ?](#comment-réinitialiser-les-mots-de-passe-des-comptes)
+- [Préfixes et suffixes](#pr-fixes-et-suffixes)
+  * [Comment ajouter un préfixe au dépôt ?](#comment-ajouter-un-préfixe-au-dépôt)
+  * [Quel suffixe choisir pour mon DOI ?](#quel-suffixe-choisir-pour-mon-doi)
+- [API DataCite et intégration des dépôts](#api-datacite-et-int-gration-des-d-p-ts)
+  * [Existe-t-il une API d'intégration DataCite disponible pour mon dépôt ?](#existe-t-il-une-api-dintégration-datacite-disponible-pour-mon-dépôt)
+  * [Quelles API sont disponibles pour l'enregistrement des DOI ?](#quelles-api-sont-disponibles-pour-lenregistrement-des-doi)
+  * [Quelles API sont disponibles pour récupérer des informations sur les DOI ?](#quelles-api-sont-disponibles-pour-récupérer-des-informations-sur-les-doi)
+- [Directives en matière de bonnes pratiques](#directives-en-mati-re-de-bonnes-pratiques)
+  * [Comment supprimer un DOI ? Comment gérer les DOI des enregistrements supprimés ?](#comment-supprimer-un-doi-comment-gérer-les-doi-des-enregistrements-supprimés)
+  * [Où trouver plus d'informations sur le schéma de métadonnées de DataCite ?](#où-trouver-plus-dinformations-sur-le-schéma-de-métadonnées-de-datacite)
+  * [Comment créer des DOI pour des publications ou des jeux de données bilingues ?](#comment-créer-des-doi-pour-des-publications-ou-des-jeux-de-données-bilingues)
+  * [Comment les DOI améliorent-ils la découverte de mon dépôt ?](#comment-les-doi-améliorent-ils-la-découverte-de-mon-dépôt)
 
 ## Comptes DataCite
 ### Pourquoi avoir plusieurs comptes ?
