@@ -63,7 +63,7 @@ Pour plus d'informations, consultez les guides suivants pour choisir un suffixe 
 
 ## API DataCite et intégration des dépôts
 ### Existe-t-il une API d'intégration DataCite disponible pour mon dépôt ?
-Il y a des intégrations DataCite pour de nombreuses plateformes de dépôt, notamment DSpace et OJS. Ces intégrations vous permettent d'automatiser l'enregistrement des DOI sans avoir à passer par l'interface Fabrica. Veuillez consulter la liste des intégrations logicielles des fournisseurs de services et la liste des fournisseurs de services de DataCite.
+Il y a des intégrations DataCite pour de nombreuses plateformes de dépôt, notamment DSpace et OJS. Ces intégrations vous permettent d'automatiser l'enregistrement des DOI sans avoir à passer par l'interface Fabrica. Veuillez consulter la liste des intégrations logicielles des fournisseurs de services ([Service Provider Software Integrations](https://support.datacite.org/docs/service-provider-software-integrations)) et la liste des fournisseurs de services de DataCite ([List of DataCite Service Providers](https://support.datacite.org/docs/list-of-datacite-service-providers)).
 
 Plusieurs plateformes de dépôt ont également des intégrations indépendantes ne provenant peut-être pas de fournisseurs de services officiels de DataCite. Si aucune intégration ne figure dans la liste ci-dessus pour votre logiciel de dépôt, veuillez communiquer avec nous à datacite@crkn.ca pour obtenir de l'aide et de l'information sur les intégrations indépendantes.
 
