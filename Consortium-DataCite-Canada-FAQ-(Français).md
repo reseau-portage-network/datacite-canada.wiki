@@ -40,7 +40,7 @@ Vous devrez vous connecter à vos comptes de dépôts (par exemple ABC.DEPOT1) p
 ### Comment réinitialiser les mots de passe des comptes ?
 Accédez à https://doi.datacite.org/reset, saisissez l'identifiant du compte et cliquez sur Envoyer le lien. Un courriel de réinitialisation du mot de passe sera envoyé à l'adresse courriel enregistrée pour votre compte et expirera 24 heures après. Si vous ne recevez pas ce courriel ou si vous devez modifier l'adresse électronique de votre compte, veuillez envoyer un message à datacite@crkn.ca. 
 
-Pour plus d’informations, consultez la documentation DataCite : Reset the Fabrica Password
+Pour plus d’informations, consultez la documentation DataCite : [Reset the Fabrica Password](https://support.datacite.org/docs/reset-fabrica-password)
 
 ## Préfixes et suffixes
 ### Comment ajouter un préfixe au dépôt ?
