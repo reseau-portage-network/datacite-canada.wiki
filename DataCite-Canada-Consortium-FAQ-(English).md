@@ -54,7 +54,7 @@ You can also manually specify a DOI suffix. DataCite recommends that you use onl
 
 For more information, see the following guides to selecting a DOI suffix:
 
-- What characters should I use in the sufifx of my DOI? (DataCite Documentation): https://support.datacite.org/docs/what-characters-should-i-use-in-the-suffix-of-my-doi
+- What characters should I use in the suffix of my DOI? (DataCite Documentation): https://support.datacite.org/docs/what-characters-should-i-use-in-the-suffix-of-my-doi
 - DOI Basics - Suffix (DataCite Documentation): https://support.datacite.org/docs/doi-basics#suffix 
 - Tips for Creating a DOI Suffix (Crossref): https://www.crossref.org/education/member-setup/constructing-your-dois/#00007 
 - Cool DOI’s (DataCite Blog): https://doi.org/10.5438/55e5-t5c0 
