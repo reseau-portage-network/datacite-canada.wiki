@@ -49,13 +49,13 @@ Si vous devez ajouter un nouveau préfixe, veuillez envoyer un courriel à datac
 ### Quel suffixe choisir pour mon DOI ?
 DataCite peut générer automatiquement un suffixe DOI via Fabrica ou les API. Voici un extrait de la documentation de démarrage de DataCite :
 
-> Un suffixe DOI doit être unique dans chaque préfixe. La longueur optimale d'un suffixe DOI est de 6 à 10 caractères. Cette longueur est suffisante pour garantir l'unicité, mais suffisamment courte pour éviter les erreurs de frappe ou de mise en forme du texte. Le système DataCite n'accepte pas les DOI de plus de 255 caractères. L'option la plus simple et la plus recommandée consiste à utiliser un suffixe généré de manière aléatoire. Les chaînes DOI générées automatiquement utilisent les lettres de a à z et les chiffres de 0 à 9. Elles évitent les i, l et o car ils sont facilement confondus avec les 0 et 1. Les suffixes sont regroupés en groupes de 4, séparés par un trait d'union. Vous pouvez générer un suffixe aléatoire à la fois dans Fabrica et dans l'API ; votre DOI ressemblera à ceci 10.5438/9te8-5h68. (Extrait de https://support.datacite.org/docs/getting-started#suffixes)
+> Un suffixe DOI doit être unique dans chaque préfixe. La longueur optimale d'un suffixe DOI est de 6 à 10 caractères. Cette longueur est suffisante pour garantir l'unicité, mais suffisamment courte pour éviter les erreurs de frappe ou de mise en forme du texte. Le système DataCite n'accepte pas les DOI de plus de 255 caractères. L'option la plus simple et la plus recommandée consiste à utiliser un suffixe généré de manière aléatoire. Les chaînes DOI générées automatiquement utilisent les lettres de a à z et les chiffres de 0 à 9. Elles évitent les i, l et o car ils sont facilement confondus avec les 0 et 1. Les suffixes sont regroupés en groupes de 4, séparés par un trait d'union. Vous pouvez générer un suffixe aléatoire à la fois dans Fabrica et dans l'API ; votre DOI ressemblera à ceci 10.5438/9te8-5h68. (Extrait de https://datacite.org/assets/Getting%20started%20Guide.pdf)
 
 Vous pouvez également spécifier manuellement un suffixe DOI. DataCite vous recommande de n'utiliser que des lettres minuscules de a à z, des chiffres de 0 à 9 et des traits d'union. Si nécessaire, un suffixe DOI peut également contenir des lettres majuscules et les caractères "._;()/". Les DOI sont sensibles à la casse.
 
 Pour plus d'informations, consultez les guides suivants pour choisir un suffixe DOI :
 
-- Getting Started—Suffixes (Documentation DataCite) : https://support.datacite.org/docs/getting-started#suffixes
+- What characters should I use in the suffix of my DOI? (Documentation DataCite): https://support.datacite.org/docs/what-characters-should-i-use-in-the-suffix-of-my-doi
 - DOI Basics — Suffix (Documentation DataCite): https://support.datacite.org/docs/doi-basics#suffix 
 - Tips for Creating a DOI Suffix (Documentation Crossref): https://www.crossref.org/education/member-setup/constructing-your-dois/#00007 
 - Cool DOI’s (Blogue DataCite): https://doi.org/10.5438/55e5-t5c0 
@@ -86,7 +86,7 @@ Le service DataCite Event Data peut être utilisé pour récupérer des informat
 - Guide de l'API DataCite REST : https://support.datacite.org/docs/api 
 - Guide de l’API DataCite GraphQL : https://support.datacite.org/docs/datacite-graphql-api-guide
  - Point terminal de l’API GraphQL : https://api.datacite.org/graphql 
-- Guide de l'API DataCite Event Data : https://support.datacite.org/docs/eventdata-guide 
+- L'API DataCite Event Data : https://support.datacite.org/docs/eventdata-guide 
 
 ## Directives en matière de bonnes pratiques
 ### Comment supprimer un DOI ? Comment gérer les DOI des enregistrements supprimés ?
