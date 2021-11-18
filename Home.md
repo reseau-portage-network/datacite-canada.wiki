@@ -5,6 +5,6 @@ More information on the DataCite Canada Consortium:
 https://www.crkn-rcdr.ca/en/datacite-canada-consortium
 
 
-[Consortium DataCite Canada FAQ (Français)](https://github.com/reseau-portage-network/datacite-canada/wiki/Consortium-DataCite-Canada-QFP-(Fran%C3%A7ais))  
+[Consortium DataCite Canada FAQ (Français)](https://github.com/reseau-portage-network/datacite-canada/wiki/Consortium-DataCite-Canada-FAQ-(Fran%C3%A7ais))  
 Plus d'informations sur le consortium DataCite Canada: 
 https://www.crkn-rcdr.ca/fr/consortium-datacite-canada
